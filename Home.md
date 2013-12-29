@@ -1,0 +1,1 @@
+Welcome to the haxe-chip-8-emulator wiki!
